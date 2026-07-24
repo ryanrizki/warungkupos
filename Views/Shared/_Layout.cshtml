@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Warung Ku</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/WarungKuPos.styles.css" asp-append-version="true" />
+</head>
+<body>
+    <div class="container-fluid py-3">
+        <header class="d-flex align-items-center mb-4">
+            <h1 class="me-4 mb-0 fw-bold">Warung Ku</h1>
+            <div class="btn-group" role="group">
+                <a class="btn @(ViewBag.ActiveTab == "pos" ? "btn-success" : "btn-outline-success")"
+                   asp-controller="Pos" asp-action="Index">Point Of Sale</a>
+                <a class="btn @(ViewBag.ActiveTab == "list" ? "btn-info" : "btn-outline-info")"
+                   asp-controller="Transaction" asp-action="Index">List Transaction</a>
+            </div>
+        </header>
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
