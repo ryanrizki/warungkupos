@@ -2,11 +2,10 @@
 (function () {
     "use strict";
 
-    // Seeded to match the mockup (Total 11.000, Grand Total 9.650). Remove for a clean start.
-    let items = [
-        { itemName: "Indomie", quantity: 2, price: 2000 },
-        { itemName: "Susu Kotak", quantity: 1, price: 7000 }
-    ];
+    // let items = [
+    //     { itemName: "Indomie", quantity: 2, price: 2000 },
+    //     { itemName: "Susu Kotak", quantity: 1, price: 7000 }
+    // ];
 
     const fmt = (n) => Number(n).toLocaleString("id-ID");
 
